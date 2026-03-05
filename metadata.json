@@ -1,0 +1,5 @@
+{
+  "name": "SmartPOS",
+  "description": "A modern Point of Sale system with product management, QRIS/Cash payments, and Bluetooth thermal printing support.",
+  "requestFramePermissions": ["bluetooth"]
+}

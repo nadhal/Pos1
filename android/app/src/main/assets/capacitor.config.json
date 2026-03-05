@@ -1,0 +1,5 @@
+{
+	"appId": "com.smartpos.app",
+	"appName": "SmartPOS",
+	"webDir": "dist"
+}

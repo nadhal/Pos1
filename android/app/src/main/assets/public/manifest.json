@@ -1,0 +1,21 @@
+{
+  "name": "SmartPOS",
+  "short_name": "SmartPOS",
+  "description": "Aplikasi Kasir Pintar Offline",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/pos/192/192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://picsum.photos/seed/pos/512/512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
